@@ -1,5 +1,0 @@
-# Danilo
-fjknds
-
-sdjknscc
-sdckmc
