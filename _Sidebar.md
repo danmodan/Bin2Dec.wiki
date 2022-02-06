@@ -1,4 +1,4 @@
-[Home](https://github.com/danmodan/Bin2Dec/wiki)
+[Home](https://github.com/danmodan/Bin2Dec/wiki) \
 [Briefing](https://github.com/danmodan/Bin2Dec/wiki/Briefing) \
 [Proposta Comercial](https://github.com/danmodan/Bin2Dec/wiki/Proposta-Comercial) \
 [Audience Persona](https://github.com/danmodan/Bin2Dec/wiki/Audience-Persona) \
