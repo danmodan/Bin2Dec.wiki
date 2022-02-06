@@ -1,5 +1,3 @@
-# Briefing
-
 **P: Nome do cliente:**
 
 **R:** Faculdade Acme.
@@ -20,7 +18,7 @@
 
 **R:** 1 dia.
 
-## Mais sobre o cliente
+### Mais sobre o cliente
 
 **P: Detalhes sobre o cliente:**
 
@@ -34,7 +32,7 @@
 
 **R:** Ensino superior de cursos de biomedicina e matemática aplicada. Adultos de qualquer idade, mas em sua maioria de 20 à 40 anos.
 
-## Mais sobre a solução
+### Mais sobre a solução
 
 **P: Quais são os principais objetivos da aplicação? Informar? Vender? Dar suporte? Divertir?**
 
