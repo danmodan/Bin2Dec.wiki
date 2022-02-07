@@ -72,12 +72,12 @@
 
 **R:** O público alvo prioritário são os alunos da faculde, mas vale empenhar o SEO no site para aparecer nos motores de busca para qualquer um.
 
-## Contato
+### Contato
 
 **P: Nome, e-mail, telefone, horário:**
 
 **R:**
-- Danmodan
-- danmodan92@gmail.com
-- +55 11 91234-1234
+- Funcinário Acme
+- contato@acme.com
+- +55 11 90000-0000
 - Segunda à sexta das 08:00 às 19:00
