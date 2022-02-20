@@ -57,7 +57,7 @@ O usuário deve ter uma experiência de usar uma calculadora digital com teclas 
 
 **P: O design da solução terá elementos da marca como cores e tipografia? Possui logo e manual da marca?**
 
-**R:** Sim. As cores vermelha (f64740) e preta(100007). Tipografia, à escolher. O logo: http://acmelogos.com/.
+**R:** Sim. As cores vermelha (f64740) e preta(100007). Tipografia, à escolher. O logo: "fa-regular fa-book-open-reader".
 
 **P: Cite todo tipo de objeção em relação ao design da solução (cor, estilo, tipografia, funcionalidade):**
 

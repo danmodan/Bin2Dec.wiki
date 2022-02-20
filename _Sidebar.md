@@ -1,7 +1,16 @@
-[Home](https://github.com/danmodan/Bin2Dec/wiki) \
-[Briefing](https://github.com/danmodan/Bin2Dec/wiki/Briefing) \
-[Escopo](https://github.com/danmodan/Bin2Dec/wiki/Escopo) \
-[Proposta Comercial](https://github.com/danmodan/Bin2Dec/wiki/Proposta-Comercial) \
-[Audience Persona](https://github.com/danmodan/Bin2Dec/wiki/Audience-Persona) \
-[Análise de concorrência](https://github.com/danmodan/Bin2Dec/wiki/An%C3%A1lise-de-concorr%C3%AAncia) \
-[Atributos da Marca](https://github.com/danmodan/Bin2Dec/wiki/Atributos-da-Marca) 
+1. [Home](https://github.com/danmodan/Bin2Dec/wiki)
+1. [Briefing](https://github.com/danmodan/Bin2Dec/wiki/Briefing)
+1. [Escopo](https://github.com/danmodan/Bin2Dec/wiki/Escopo)
+1. [Proposta Comercial](https://github.com/danmodan/Bin2Dec/wiki/Proposta-Comercial)
+1. [Contrato](https://github.com/danmodan/Bin2Dec/wiki/Contrato)
+1. [Atributos da Marca](https://github.com/danmodan/Bin2Dec/wiki/Atributos-da-Marca) 
+1. Pesquisa de usuários
+   1. [Audience Persona](https://github.com/danmodan/Bin2Dec/wiki/Audience-Persona)
+   1. [Análise de concorrência](https://github.com/danmodan/Bin2Dec/wiki/An%C3%A1lise-de-concorr%C3%AAncia)
+   1. [Estórias de usuários](https://github.com/danmodan/Bin2Dec/wiki/Est%C3%B3rias%20de%20usu%C3%A1rios)
+1. Design
+   1. [Diagramas](https://github.com/danmodan/Bin2Dec/wiki/Diagramas)
+   1. [Moodboard](https://github.com/danmodan/Bin2Dec/wiki/Moodboard)
+   1. [Style tile](https://github.com/danmodan/Bin2Dec/wiki/Style%20tile)
+   1. [Elements collage](https://github.com/danmodan/Bin2Dec/wiki/Elements%20collage)
+   1. [Layouts](https://github.com/danmodan/Bin2Dec/wiki/Layouts)

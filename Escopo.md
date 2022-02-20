@@ -52,19 +52,19 @@ Com o acesso público ao site, a optimização em motores de buscas e a divulga�
 
 **\[RNF001]**
 1. A hospedagem deve ser no GitHub Pages.
-2. O desenvolvimento deve ser em HTML, CSS e JavaScript.
+1. O desenvolvimento deve ser em HTML, CSS e JavaScript.
 
 **\[RNF002]**
 1. Usar as cores vermelha (f64740) e preta(100007).
-2. Usar o logo http://acmelogos.com/.
-3. Exemplos:
+1. Usar o logo "fa-regular fa-book-open-reader".
+1. Exemplos:
    - https://digitalsynopsis.com/design/how-to-create-glass-effect-for-ui-design/
    - https://dribbble.com/shots/14519891--Full-moon-O
    - https://dribbble.com/shots/14761061-DailyUI004-Calculator
 
 **\[RNF003]**
 1. Possuirá apenas botões e display de resultado.
-2. A digitação via teclado físico será permitida.
+1. A digitação via teclado físico será permitida.
 
 ## Escopo
 - [x] Levantar requisitos
@@ -86,10 +86,11 @@ Com o acesso público ao site, a optimização em motores de buscas e a divulga�
 ## Não escopo
 
 1. O site não terá internacionalização.
+1. O site não terá acessibilidade.
 
 ## Premissas
 
-1. O cliente fornecerá o logo da marca quando for pedido: http://acmelogos.com/.
+1. O cliente fornecerá o logo da marca quando for pedido: "fa-regular fa-book-open-reader".
 
 ## Restrições
 
@@ -107,11 +108,11 @@ Com o acesso público ao site, a optimização em motores de buscas e a divulga�
 ## Cronograma de marcos e critérios de aceite
 
 - 20/02/2022
-  - Pesquisa de usuários
+  - Entrega da pesquisa de usuários
   - Critério de aceite:
     - De acordo com a validação do cliente
 - 21/02/2022
-  - Layout do site
+  - Entrega do layout do site
   - Critério de aceite:
     - De acordo com a validação do cliente
 - 22/02/2022
