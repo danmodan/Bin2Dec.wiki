@@ -5,9 +5,7 @@
 1. [Contrato](https://github.com/danmodan/Bin2Dec/wiki/Contrato)
 1. [Atributos da Marca](https://github.com/danmodan/Bin2Dec/wiki/Atributos-da-Marca) 
 1. Pesquisa de usuários
-   1. [Audience Persona](https://github.com/danmodan/Bin2Dec/wiki/Audience-Persona)
    1. [Análise de concorrência](https://github.com/danmodan/Bin2Dec/wiki/An%C3%A1lise-de-concorr%C3%AAncia)
-   1. [Estórias de usuários](https://github.com/danmodan/Bin2Dec/wiki/Est%C3%B3rias%20de%20usu%C3%A1rios)
 1. Design
    1. [Diagramas](https://github.com/danmodan/Bin2Dec/wiki/Diagramas)
    1. [Moodboard](https://github.com/danmodan/Bin2Dec/wiki/Moodboard)
