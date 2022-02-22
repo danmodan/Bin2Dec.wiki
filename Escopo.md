@@ -68,14 +68,12 @@ Com o acesso público ao site, a optimização em motores de buscas e a divulga�
 
 ## Escopo
 - [x] Levantar requisitos
-- [ ] Fazer pesquisa de usuários
-  - [ ] Análise de concorrência
-  - [ ] Audience persona
-  - [ ] Estórias de usuários
+- [x] Fazer pesquisa de usuários
+  - [x] Análise de concorrência
 - [ ] Obter os conteúdos e elaborar palavras-chave do SEO
 - [ ] Fazer layout
-  - [ ] Fazer diagramas de sitemap
-  - [ ] Fazer diagramas de wireframe
+  - [x] Fazer diagramas de sitemap
+  - [x] Fazer diagramas de wireframe
   - [ ] Fazer moodboards
   - [ ] Fazer style tiles
   - [ ] Fazer elements collage
