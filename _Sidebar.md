@@ -10,5 +10,4 @@
    1. [Diagramas](https://github.com/danmodan/Bin2Dec/wiki/Diagramas)
    1. [Moodboard](https://github.com/danmodan/Bin2Dec/wiki/Moodboard)
    1. [Style tile](https://github.com/danmodan/Bin2Dec/wiki/Style%20tile)
-   1. [Elements collage](https://github.com/danmodan/Bin2Dec/wiki/Elements%20collage)
-   1. [Layouts](https://github.com/danmodan/Bin2Dec/wiki/Layouts)
+   1. [Mockup](https://github.com/danmodan/Bin2Dec/wiki/Mockup)
